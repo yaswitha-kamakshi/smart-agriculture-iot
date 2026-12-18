@@ -56,3 +56,11 @@ The log confirms a full automatic cycle: soil moisture fell to 34.4%, the pump t
 
 ## Note
 Sensor data is simulated. Real hardware calibration and testing are future work.
+
+## Author
+
+**Yaswitha Kamakshi**
+       [CSE]
+- GitHub: [@yaswitha-kamakshi](https://github.com/yaswitha-kamakshi)
+- LinkedIn: [www.linkedin.com/in/yaswitha-kamakshi-292b5242b]
+- Email: [yaswithakamakshi.5pq@gmail.com]
