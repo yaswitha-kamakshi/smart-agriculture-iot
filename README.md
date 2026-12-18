@@ -34,10 +34,10 @@ Simulated sensor node -> MQTT broker (Mosquitto) -> Node-RED (dashboard, rules, 
 ![Node-RED flow](images/flow.png)
 
 ### Dashboard: pump OFF
-![Dashboard pump off](images/dashboard_pump_off.png)
+![Dashboard pump off](images/dash_pump_off.png)
 
 ### Dashboard: pump ON
-![Dashboard pump on](images/dashboard_pump_on.png)
+![Dashboard pump on](images/dash_pump_on.png)
 
 ### Low soil-moisture alert
 ![Soil alert](images/alert_soil.png)
