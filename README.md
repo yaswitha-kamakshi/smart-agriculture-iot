@@ -1,4 +1,4 @@
-# IoT-Enabled Smart Agriculture Monitoring System
+# 🌱 🌾 IoT-Enabled Smart Agriculture Monitoring System 📊 📈
 
 A simulation-based smart irrigation system using Python, MQTT (Mosquitto) and Node-RED.
 
@@ -9,7 +9,7 @@ A simulation-based smart irrigation system using Python, MQTT (Mosquitto) and No
 - Alerts for low soil moisture (<20%) and high temperature (>38 C)
 - CSV data logging
 
-## Architecture
+## 🚀 Architecture
 Simulated sensor node -> MQTT broker (Mosquitto) -> Node-RED (dashboard, rules, logging) -> pump command -> sensor node
 
 | Topic | Direction | Payload |
@@ -28,7 +28,7 @@ Simulated sensor node -> MQTT broker (Mosquitto) -> Node-RED (dashboard, rules, 
 3. Run `python simulator.py`
 4. Open http://localhost:1880/ui
 
-## Screenshots
+## 📡 📶 Screenshots
 
 ### Node-RED flow
 ![Node-RED flow](images/flow.png)
