@@ -2,14 +2,14 @@
 
 A simulation-based smart irrigation system using Python, MQTT (Mosquitto) and Node-RED.
 
-## Features
+## ✨ Features
 - Live soil moisture, temperature, humidity and light monitoring
 - Automatic irrigation: pump ON below 35% soil moisture, OFF above 55%
 - Manual pump override and auto/manual mode switch
 - Alerts for low soil moisture (<20%) and high temperature (>38 C)
 - CSV data logging
 
-## 🚀 Architecture
+## 🏗️ Architecture
 Simulated sensor node -> MQTT broker (Mosquitto) -> Node-RED (dashboard, rules, logging) -> pump command -> sensor node
 
 | Topic | Direction | Payload |
@@ -17,18 +17,18 @@ Simulated sensor node -> MQTT broker (Mosquitto) -> Node-RED (dashboard, rules, 
 | farm/node1/data | Node to dashboard | JSON: temp, hum, soil, light, pump |
 | farm/node1/pump/set | Dashboard to node | ON or OFF |
 
-## Requirements
+## 🛠️ Requirements
 - Python 3 and paho-mqtt (`pip install paho-mqtt`)
 - Mosquitto MQTT broker
 - Node.js, Node-RED and node-red-dashboard
 
-## How to run
+## ▶️ How to run
 1. Start Mosquitto.
 2. Start Node-RED (`node-red`), import `smartfarm_flow.json` (menu > Import) and click Deploy.
 3. Run `python simulator.py`
 4. Open http://localhost:1880/ui
 
-## 📡 📶 Screenshots
+## 📸 Screenshots
 
 ### Node-RED flow
 ![Node-RED flow](images/flow.png)
@@ -51,13 +51,13 @@ Simulated sensor node -> MQTT broker (Mosquitto) -> Node-RED (dashboard, rules, 
 ### Soil moisture trend
 ![Soil moisture chart](images/soil_chart.png)
 
-## Results
+## 📌 Results
 The log confirms a full automatic cycle: soil moisture fell to 34.4%, the pump turned ON, soil rose to 55.4%, and the pump turned OFF.
 
 ## Note
 Sensor data is simulated. Real hardware calibration and testing are future work.
 
-## Author
+## 👩‍💻 Author
 
 **Yaswitha Kamakshi**
        [CSE]
