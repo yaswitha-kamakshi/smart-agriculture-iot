@@ -31,25 +31,25 @@ Simulated sensor node -> MQTT broker (Mosquitto) -> Node-RED (dashboard, rules, 
 ## Screenshots
 
 ### Node-RED flow
-![Node-RED flow](screenshots/flow.png)
+![Node-RED flow](images/flow.png)
 
 ### Dashboard: pump OFF
-![Dashboard pump off](screenshots/dashboard_pump_off.png)
+![Dashboard pump off](images/dashboard_pump_off.png)
 
 ### Dashboard: pump ON
-![Dashboard pump on](screenshots/dashboard_pump_on.png)
+![Dashboard pump on](images/dashboard_pump_on.png)
 
 ### Low soil-moisture alert
-![Soil alert](screenshots/alert_soil.png)
+![Soil alert](images/alert_soil.png)
 
 ### High-temperature alert
-![Temperature alert](screenshots/alert_temp.png)
+![Temperature alert](images/alert_temp.png)
 
 ### Logged irrigation cycle
-![Log file](screenshots/log.png)
+![Log file](images/log.png)
 
 ### Soil moisture trend
-![Soil moisture chart](screenshots/soil_chart.png)
+![Soil moisture chart](images/soil_chart.png)
 
 ## Results
 The log confirms a full automatic cycle: soil moisture fell to 34.4%, the pump turned ON, soil rose to 55.4%, and the pump turned OFF.
